@@ -1,8 +1,8 @@
 
-#!/bin/bash
+#!/usr/bin/env bash
 
 # Automatiserar Git och GitHub
-# Lägger till, committar och pushar projektets ändringar
+# Add, commit, pull och push
 
 set -e
 
@@ -10,40 +10,41 @@ echo "=============================="
 echo "      GIT AUTOMATION"
 echo "=============================="
 
-# Hitta projektets katalog
-REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# Hitta projektets rotkatalog
+REPO_DIR="$(git rev-parse --show-toplevel)"
 cd "$REPO_DIR"
 
-# Kontrollera att katalogen är ett Git-repository
-if ! git rev-parse --is-inside-work-tree > /dev/null 2>&1; then
-    echo "[ERROR] Detta är inte ett Git-repository."
-    exit 1
-fi
-
+# Lägg till nya och ändrade filer
 echo ""
-echo "[+] Lägger till ändrade och nya filer..."
-
+echo "[+] Lägger till filer..."
 git add -A
 
-# Kontrollera om det finns ändringar att committa
-if git diff --cached --quiet; then
-    echo "[INFO] Det finns inga nya ändringar att spara."
-    exit 0
+# Kontrollera om det finns ändringar
+if ! git diff --cached --quiet; then
+
+    COMMIT_MSG="${1:-Uppdaterar projektfiler}"
+
+    echo ""
+    echo "[+] Skapar commit..."
+    git commit -m "$COMMIT_MSG"
+
+else
+    echo ""
+    echo "[INFO] Inga nya ändringar att committa."
 fi
 
-# Använd eget commit-meddelande om ett anges
-COMMIT_MSG="${1:-Uppdaterar projektfiler}"
-
+# Hämta senaste ändringarna från GitHub
 echo ""
-echo "[+] Skapar commit..."
-git commit -m "$COMMIT_MSG"
+echo "[+] Hämtar ändringar från GitHub..."
+git pull --rebase origin main
 
+# Skicka ändringarna till GitHub
 echo ""
-echo "[+] Skickar ändringarna till GitHub..."
+echo "[+] Skickar ändringar till GitHub..."
 git push origin main
 
 echo ""
 echo "=============================="
-echo "   UPPLADDNING KLAR!"
+echo "      GITHUB KLART!"
 echo "=============================="
 
