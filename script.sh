@@ -56,13 +56,6 @@ echo "[+] PROCESSOR"
 lscpu
 
 echo ""
-echo "[+] MINNE"
-free -h
-
-
-
-
-echo ""
 echo "=============================="
 echo "       KLART!"
 echo "=============================="
