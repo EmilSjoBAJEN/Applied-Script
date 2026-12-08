@@ -1,0 +1,105 @@
+==============================
+     SYSTEMINFORMATION
+==============================
+
+Användare:
+root
+
+Datornamn:
+kali
+
+Datum och tid:
+Tue Dec  8 05:29:03 AM EST 2026
+
+Nuvarande katalog:
+/root/kod/applied-script
+
+Linux-version:
+6.19.14+kali-amd64
+
+Systemets drifttid:
+ 05:29:03 up  2:33,  1 user,  load average: 0.19, 0.34, 0.52
+
+Diskutrymme:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        79G   18G   57G  24% /
+
+Minne:
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       1.1Gi       3.4Gi        23Mi       1.6Gi       4.7Gi
+Swap:          953Mi          0B       953Mi
+
+Nätverksinformation:
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             10.0.0.1/24 fe80::e485:a398:66db:242a/64 
+
+[+] SYSTEMINFORMATION
+Linux kali 6.19.14+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.19.14-1+kali1 (2026-05-05) x86_64 GNU/Linux
+
+[+] LINUX-VERSION
+PRETTY_NAME="Kali GNU/Linux Rolling"
+NAME="Kali GNU/Linux"
+VERSION_ID="2026.2"
+VERSION="2026.2"
+VERSION_CODENAME=kali-rolling
+ID=kali
+ID_LIKE=debian
+HOME_URL="https://www.kali.org/"
+SUPPORT_URL="https://forums.kali.org/"
+BUG_REPORT_URL="https://bugs.kali.org/"
+ANSI_COLOR="1;31"
+
+[+] PROCESSOR
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              12th Gen Intel(R) Core(TM) i5-1235U
+CPU family:                              6
+Model:                                   154
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                4
+Microcode version:                       0xffffffff
+BogoMIPS:                                4992.02
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 cx16 pcid sse4_1 sse4_2 movbe popcnt aes rdrand hypervisor lahf_lm abm 3dnowprefetch ibrs_enhanced fsgsbase bmi1 bmi2 invpcid rdseed adx clflushopt sha_ni arat md_clear flush_l1d arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               192 KiB (4 instances)
+L1i cache:                               128 KiB (4 instances)
+L2 cache:                                5 MiB (4 instances)
+L3 cache:                                48 MiB (4 instances)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Vulnerable: No microcode
+Vulnerability Retbleed:                  Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Vulnerable
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+
+[+] MINNE
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       1.1Gi       3.4Gi        23Mi       1.6Gi       4.7Gi
+Swap:          953Mi          0B       953Mi
+
+==============================
+       KLART!
+==============================
