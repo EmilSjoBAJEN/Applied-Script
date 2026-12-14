@@ -1,1 +1,4 @@
 *.txt
+!2-mini-hash/my_passwords.txt
+/pat.txt
+*.swp
