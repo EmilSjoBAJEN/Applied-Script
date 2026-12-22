@@ -28,6 +28,9 @@ Only the hashes are saved in `my_passwords.txt`. Plaintext passwords are not pri
 ## Hashcat
 
 Hashcat is used with the following settings:
+## PWNED!
+All 10 password hashes cracked! Try harder next time.
+![Pwned](pwned.png)
 
 - Hash mode: `-m 0` (MD5)
 - Attack mode: `-a 3` (Mask attack)
